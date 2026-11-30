@@ -210,5 +210,5 @@ See the [LICENSE](LICENSE) file for details.
 ---
 
 *Ultimo aggiornamento / Last update: Novembre 2026*  
-**Versione / Version: 1.8.7**
+**Versione / Version: 1.0.0**
 
