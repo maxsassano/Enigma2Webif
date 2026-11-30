@@ -1,3 +1,8 @@
+---
+layout: default
+title: Privacy Policy - Enigma2Webif
+---
+
 # Privacy Policy — Enigma2Webif
 
 🇮🇹 [Italiano](#-italiano) · 🇬🇧 [English](#-english)
